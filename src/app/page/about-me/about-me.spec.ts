@@ -59,8 +59,8 @@ describe('AboutMe', () => {
 
     expect(resume).toBeTruthy();
     expect(resume.textContent?.replace(/\s+/g, ' ').trim()).toBe('Resume');
-    expect(resume.getAttribute('href')).toBe('Jay_Cen_Frontend_Resume.pdf');
-    expect(resume.getAttribute('download')).toBe('Jay_Cen_Frontend_Resume.pdf');
+    expect(resume.getAttribute('href')).toBe('Jay_Cen_Resume_Software_Engineer.pdf');
+    expect(resume.getAttribute('download')).toBe('Jay_Cen_Resume_Software_Engineer.pdf');
   });
 
   it('should render stats inside design-style cards', () => {

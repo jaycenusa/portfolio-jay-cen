@@ -53,8 +53,8 @@ export const socialLinks: SocialLink[] = [
 
 export const resumeLink = {
   label: 'Resume',
-  href: 'Jay_Cen_Frontend_Resume.pdf',
-  download: 'Jay_Cen_Frontend_Resume.pdf',
+  href: 'Jay_Cen_Resume_Software_Engineer.pdf',
+  download: 'Jay_Cen_Resume_Software_Engineer.pdf',
 } as const;
 
 export const portfolioStats = [
@@ -114,7 +114,7 @@ export const portfolioProjects: PortfolioProject[] = [
     year: '2026',
     name: 'Portfolio Jay Cen',
     description:
-      'A personal portfolio website showcasing Jay Cen as a UX-minded, quality-driven frontend engineer with dedicated pages, responsive layout, and automated CI/CD.',
+      'A personal portfolio website showcasing Jay Cen as a UX-minded, quality-driven software engineer with dedicated pages, responsive layout, and automated CI/CD.',
     tags: ['Angular', 'TypeScript', 'Tailwind CSS', 'Playwright'],
     githubUrl: 'https://github.com/jaycenusa/portfolio-jay-cen/',
     previewUrl: 'https://jaycenusa.github.io/portfolio-jay-cen/',

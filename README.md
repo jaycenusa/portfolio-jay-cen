@@ -1,6 +1,6 @@
 # Jay Cen Portfolio
 
-A personal portfolio website showcasing Jay Cen as a UX-minded, quality-driven frontend engineer. The application presents professional information across dedicated pages for background, achievements, projects, and contact details.
+A personal portfolio website showcasing Jay Cen as a UX-minded, quality-driven software engineer. The application presents professional information across dedicated pages for background, achievements, projects, and contact details.
 
 **Live site:** [https://jaycenusa.github.io/portfolio-jay-cen](https://jaycenusa.github.io/portfolio-jay-cen)
 
@@ -8,7 +8,7 @@ A personal portfolio website showcasing Jay Cen as a UX-minded, quality-driven f
 
 This application serves as an online portfolio to:
 
-- Introduce Jay Cen and highlight frontend engineering focus
+- Introduce Jay Cen and highlight software engineering focus
 - Share background information through the **About Me** page
 - Display accomplishments on the **Achievements** page
 - Showcase work on the **Projects** page
