@@ -53,8 +53,8 @@ export const socialLinks: SocialLink[] = [
 
 export const resumeLink = {
   label: 'Resume',
-  href: 'Jay_Cen_Frontend_Resume.pdf',
-  download: 'Jay_Cen_Frontend_Resume.pdf',
+  href: 'Jay_Cen_Resume_Software_Engineer.pdf',
+  download: 'Jay_Cen_Resume_Software_Engineer.pdf',
 } as const;
 
 export const portfolioStats = [
